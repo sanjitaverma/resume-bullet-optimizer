@@ -26,5 +26,4 @@ An AI-powered Resume Bullet Optimizer built with Python, Streamlit, and Google G
 * Enhanced ATS scoring
 
 ## Screenshot
-
-![Resume Bullet Optimizer](screenshots/result.png)
+![Resume Bullet Optimizer](screenshot/result.png)
