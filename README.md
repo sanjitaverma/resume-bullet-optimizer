@@ -24,3 +24,7 @@ An AI-powered Resume Bullet Optimizer built with Python, Streamlit, and Google G
 * Export optimized bullets
 * Copy-to-clipboard functionality
 * Enhanced ATS scoring
+
+## Screenshot
+
+![Resume Bullet Optimizer](screenshots/result.png)
